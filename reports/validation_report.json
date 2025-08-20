@@ -1,0 +1,33 @@
+{
+    "summary": {
+        "total_rows": 8,
+        "total_columns": 6
+    },
+    "missing_values": {
+        "price": {
+            "count": 1,
+            "percentage": 12.5
+        },
+        "stock_quantity": {
+            "count": 1,
+            "percentage": 12.5
+        }
+    },
+    "duplicate_rows": {
+        "count": 1
+    },
+    "data_types": {
+        "productclear_id": "object",
+        "category": "object",
+        "price": "float64",
+        "stock_quantity": "float64",
+        "rating": "float64",
+        "region": "object"
+    },
+    "categorical_anomalies": {},
+    "outliers": {
+        "rating": {
+            "count": 1
+        }
+    }
+}

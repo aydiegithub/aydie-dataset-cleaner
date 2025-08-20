@@ -1,0 +1,9 @@
+productclear_id,category,price,stock_quantity,rating,region
+A101,Electronics,1200.5,15.0,4.5,USA
+A102,Apparel,75.0,200.0,4.0,EU
+A103,Electronics,,30.0,3.5,USA
+A104,Home Goods,250.75,,4.8,USA
+A101,Electronics,1200.5,15.0,4.5,USA
+A105,Apparel,80.0,195.0,3.9,EU
+A106,Books,15.99,500.0,4.9,UK
+A107,Books,19.99,450.0,7.8,UK_typo
